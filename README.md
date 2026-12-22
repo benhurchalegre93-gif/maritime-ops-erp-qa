@@ -17,4 +17,4 @@ Em operações marítimas e de apoio portuário, falhas de cadastro, inconsistê
 1. Em um ambiente SQL (SQLite, PostgreSQL ou DB Fiddle), execute `sql/schema.sql`, depois `sql/seed.sql` e por fim `sql/queries.sql`.
 2. Para validar um arquivo CSV localmente:
    ```bash
-   python scripts/validar_planilha.py dados_exemplo.csv
+   python scripts/validar_planilha.py scripts/dados_exemplo.csv
